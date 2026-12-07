@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#075b42">
+    <title>Rooh-e-Quran - Offline</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: #060b0a;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .box {
+            padding: 30px;
+        }
+
+        h1 {
+            color: #18b77b;
+        }
+
+        p {
+            line-height: 2;
+            font-size: 18px;
+        }
+
+        button {
+            background: #075b42;
+            color: white;
+            border: 0;
+            padding: 13px 25px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h1>Rooh-e-Quran</h1>
+        <h2>Welcome!</h2>
+        <p>You are currently offline.</p>
+        <p>Please check your internet connection.</p>
+
+        <button onclick="location.reload()">
+            Try Again
+        </button>
+    </div>
+</body>
+</html>
